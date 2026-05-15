@@ -26,6 +26,8 @@ Currently, alongside my academic journey, I work as a Business Operations Lead a
 -Python Programming for Data Analysis and Automation,
 
 ## Few Skills
+-Aligning AI strategies with business goals
+
 -Business Solution,
 
 -Project Planning,
